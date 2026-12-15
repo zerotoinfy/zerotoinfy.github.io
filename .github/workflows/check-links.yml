@@ -17,6 +17,7 @@ jobs:
         with:
           args: >-
             --no-progress
+            --root-dir "${{ github.workspace }}"
             --exclude-mail
             --exclude "linkedin\.com"
             --exclude "instagram\.com"
